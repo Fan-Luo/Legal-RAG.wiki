@@ -1,4 +1,3 @@
-# Roadmap
 
 This page outlines the current status and possible future directions of Legal-RAG.
 
